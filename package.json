@@ -1,0 +1,57 @@
+{
+  "name": "@iyc-yazilim/turkey-tourism-zones",
+  "version": "1.0.0",
+  "description": "Open-source JSON & TypeScript dataset of Turkey's 81 provinces, 972 U-ETDS districts, 58 airports (IATA), 53 intercity bus terminals & neighbor tourism corridors.",
+  "keywords": [
+    "turkey",
+    "airports",
+    "bus-terminals",
+    "uetds",
+    "tourism",
+    "vip-transfer",
+    "hospitality",
+    "provinces",
+    "districts",
+    "dataset",
+    "iyc-transfersistem"
+  ],
+  "homepage": "https://iyc.com.tr/transfersistem/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IYC-Yazilim/turkey-tourism-zones.git"
+  },
+  "bugs": {
+    "url": "https://github.com/IYC-Yazilim/turkey-tourism-zones/issues"
+  },
+  "author": {
+    "name": "IYC Yazılım",
+    "email": "info@iyc.com.tr",
+    "url": "https://iyc.com.tr/"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./data/zones.json": "./data/zones.json",
+    "./data/airports.json": "./data/airports.json",
+    "./data/bus-terminals.json": "./data/bus-terminals.json",
+    "./data/provinces.json": "./data/provinces.json"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun build src/index.ts --outfile dist/index.mjs --format esm --target node && bun build src/index.ts --outfile dist/index.cjs --format cjs --target node",
+    "test": "bun -e \"import * as pkg from './dist/index.mjs'; console.log('Provinces:', pkg.getProvinces().length, 'Airports:', pkg.getAirports().length, 'Nearest to Antalya:', pkg.findNearestAirport(36.8987, 30.8005)?.name);\""
+  }
+}

@@ -1,0 +1,2429 @@
+[
+  {
+    "city": "Adana",
+    "plateCode": "01",
+    "districts": [
+      "Aladağ",
+      "Ceyhan",
+      "Çukurova",
+      "Feke",
+      "İmamoğlu",
+      "Karaisalı",
+      "Karataş",
+      "Kozan",
+      "Pozantı",
+      "Saimbeyli",
+      "Sarıçam",
+      "Seyhan",
+      "Tufanbeyli",
+      "Yumurtalık",
+      "Yüreğir"
+    ],
+    "airports": [
+      "Şakirpaşa Havalimanı (ADA)"
+    ],
+    "busTerminals": [
+      "Adana Şehirlerarası Otobüs Terminali"
+    ],
+    "neighborCorridors": [
+      "Adana",
+      "Adana",
+      "Adana",
+      "Adana",
+      "Adana",
+      "Adana"
+    ]
+  },
+  {
+    "city": "Adıyaman",
+    "plateCode": "02",
+    "districts": [
+      "Besni",
+      "Çelikhan",
+      "Gerger",
+      "Gölbaşı",
+      "Kahta",
+      "Adıyaman Merkez",
+      "Samsat",
+      "Sincik",
+      "Tut"
+    ],
+    "airports": [
+      "Adıyaman Havalimanı (ADF)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Adıyaman",
+      "Adıyaman",
+      "Adıyaman",
+      "Adıyaman",
+      "Adıyaman"
+    ]
+  },
+  {
+    "city": "Afyonkarahisar",
+    "plateCode": "03",
+    "districts": [
+      "Başmakçı",
+      "Bayat",
+      "Bolvadin",
+      "Çay",
+      "Çobanlar",
+      "Dazkırı",
+      "Dinar",
+      "Emirdağ",
+      "Evciler",
+      "Hocalar",
+      "İhsaniye",
+      "İscehisar",
+      "Kızılören",
+      "Afyonkarahisar Merkez",
+      "Sandıklı",
+      "Sinanpaşa",
+      "Sultandağı",
+      "Şuhut"
+    ],
+    "airports": [
+      "Afyon Havalimanı (AFY)"
+    ],
+    "busTerminals": [
+      "Afyonkarahisar Otogarı"
+    ],
+    "neighborCorridors": [
+      "Afyonkarahisar",
+      "Afyonkarahisar",
+      "Afyonkarahisar",
+      "Afyonkarahisar",
+      "Afyonkarahisar",
+      "Afyonkarahisar",
+      "Afyonkarahisar"
+    ]
+  },
+  {
+    "city": "Ağrı",
+    "plateCode": "04",
+    "districts": [
+      "Diyadin",
+      "Doğubayazıt",
+      "Eleşkirt",
+      "Hamur",
+      "Ağrı Merkez",
+      "Patnos",
+      "Taşlıçay",
+      "Tutak"
+    ],
+    "airports": [
+      "Ağrı Havalimanı (AJI)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Ağrı",
+      "Ağrı",
+      "Ağrı",
+      "Ağrı",
+      "Ağrı",
+      "Ağrı"
+    ]
+  },
+  {
+    "city": "Amasya",
+    "plateCode": "05",
+    "districts": [
+      "Göynücek",
+      "Gümüşhacıköy",
+      "Hamamözü",
+      "Amasya Merkez",
+      "Merzifon",
+      "Suluova",
+      "Taşova"
+    ],
+    "airports": [
+      "Amasya Merzifon Havalimanı (MZH)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Amasya",
+      "Amasya",
+      "Amasya",
+      "Amasya"
+    ]
+  },
+  {
+    "city": "Ankara",
+    "plateCode": "06",
+    "districts": [
+      "Akyurt",
+      "Altındağ",
+      "Ayaş",
+      "Bala",
+      "Beypazarı",
+      "Çamlıdere",
+      "Çankaya",
+      "Çubuk",
+      "Elmadağ",
+      "Etimesgut",
+      "Evren",
+      "Gölbaşı",
+      "Güdül",
+      "Haymana",
+      "Kahramankazan",
+      "Kalecik",
+      "Keçiören",
+      "Kızılcahamam",
+      "Mamak",
+      "Nallıhan",
+      "Polatlı",
+      "Pursaklar",
+      "Sincan",
+      "Şereflikoçhisar",
+      "Yenimahalle"
+    ],
+    "airports": [
+      "Esenboğa Uluslararası Havalimanı (ESB)",
+      "Etimesgut Havalimanı (ANK)"
+    ],
+    "busTerminals": [
+      "Ankara Şehirlerarası Terminal İşletmesi (AŞTİ)"
+    ],
+    "neighborCorridors": [
+      "Ankara",
+      "Ankara",
+      "Ankara",
+      "Ankara",
+      "Ankara",
+      "Ankara",
+      "Ankara"
+    ]
+  },
+  {
+    "city": "Antalya",
+    "plateCode": "07",
+    "districts": [
+      "Akseki",
+      "Aksu",
+      "Alanya",
+      "Demre",
+      "Döşemealtı",
+      "Elmalı",
+      "Finike",
+      "Gazipaşa",
+      "Gündoğmuş",
+      "İbradı",
+      "Kaş",
+      "Kemer",
+      "Kepez",
+      "Konyaaltı",
+      "Korkuteli",
+      "Kumluca",
+      "Manavgat",
+      "Muratpaşa",
+      "Serik"
+    ],
+    "airports": [
+      "Antalya Uluslararası Havalimanı (AYT)",
+      "Antalya Gazipaşa-Alanya Havalimanı (GZP)"
+    ],
+    "busTerminals": [
+      "Antalya Şehirlerarası Otobüs Terminali (Otogar)",
+      "Alanya Otogarı",
+      "Kemer Otogarı",
+      "Manavgat Otogarı",
+      "Kaş Otogarı"
+    ],
+    "neighborCorridors": [
+      "Antalya",
+      "Antalya",
+      "Antalya",
+      "Antalya",
+      "Antalya",
+      "Antalya",
+      "Kaş / Kalkan (Antalya)"
+    ]
+  },
+  {
+    "city": "Artvin",
+    "plateCode": "08",
+    "districts": [
+      "Ardanuç",
+      "Arhavi",
+      "Borçka",
+      "Hopa",
+      "Kemalpaşa",
+      "Artvin Merkez",
+      "Murgul",
+      "Şavşat",
+      "Yusufeli"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Artvin Hopa Otogarı"
+    ],
+    "neighborCorridors": [
+      "Artvin",
+      "Artvin",
+      "Artvin"
+    ]
+  },
+  {
+    "city": "Aydın",
+    "plateCode": "09",
+    "districts": [
+      "Bozdoğan",
+      "Buharkent",
+      "Çine",
+      "Didim",
+      "Efeler",
+      "Germencik",
+      "İncirliova",
+      "Karacasu",
+      "Karpuzlu",
+      "Koçarlı",
+      "Köşk",
+      "Kuşadası",
+      "Kuyucak",
+      "Nazilli",
+      "Söke",
+      "Sultanhisar",
+      "Yenipazar"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Kuşadası Otogarı",
+      "Didim Otogarı",
+      "Aydın Otogarı"
+    ],
+    "neighborCorridors": [
+      "Aydın",
+      "Aydın",
+      "Aydın",
+      "Aydın",
+      "Kuşadası (Aydın)",
+      "Didim (Aydın)",
+      "Kuşadası (Aydın)",
+      "Didim (Aydın)"
+    ]
+  },
+  {
+    "city": "Balıkesir",
+    "plateCode": "10",
+    "districts": [
+      "Altıeylül",
+      "Ayvalık",
+      "Balya",
+      "Bandırma",
+      "Bigadiç",
+      "Burhaniye",
+      "Dursunbey",
+      "Edremit",
+      "Erdek",
+      "Gömeç",
+      "Gönen",
+      "Havran",
+      "İvrindi",
+      "Karesi",
+      "Kepsut",
+      "Manyas",
+      "Marmara",
+      "Savaştepe",
+      "Sındırgı",
+      "Susurluk",
+      "Akçay / Altınoluk",
+      "Cunda Adası"
+    ],
+    "airports": [
+      "Balıkesir Koca Seyit Havalimanı (EDO)"
+    ],
+    "busTerminals": [
+      "Balıkesir Otogarı",
+      "Ayvalık Otogarı",
+      "Edremit Otogarı"
+    ],
+    "neighborCorridors": [
+      "Balıkesir",
+      "Balıkesir",
+      "Balıkesir",
+      "Balıkesir",
+      "Balıkesir",
+      "Ayvalık (Balıkesir)"
+    ]
+  },
+  {
+    "city": "Bilecik",
+    "plateCode": "11",
+    "districts": [
+      "Bozüyük",
+      "Gölpazarı",
+      "İnhisar",
+      "Bilecik Merkez",
+      "Osmaneli",
+      "Pazaryeri",
+      "Söğüt",
+      "Yenipazar"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Bilecik",
+      "Bilecik",
+      "Bilecik",
+      "Bilecik",
+      "Bilecik"
+    ]
+  },
+  {
+    "city": "Bingöl",
+    "plateCode": "12",
+    "districts": [
+      "Adaklı",
+      "Genç",
+      "Karlıova",
+      "Kiğı",
+      "Bingöl Merkez",
+      "Solhan",
+      "Yayladere",
+      "Yedisu"
+    ],
+    "airports": [
+      "Bingöl Havalimanı (BGG)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Bingöl",
+      "Bingöl",
+      "Bingöl",
+      "Bingöl",
+      "Bingöl",
+      "Bingöl"
+    ]
+  },
+  {
+    "city": "Bitlis",
+    "plateCode": "13",
+    "districts": [
+      "Adilcevaz",
+      "Ahlat",
+      "Güroymak",
+      "Hizan",
+      "Bitlis Merkez",
+      "Mutki",
+      "Tatvan"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Bitlis",
+      "Bitlis",
+      "Bitlis",
+      "Bitlis",
+      "Bitlis"
+    ]
+  },
+  {
+    "city": "Bolu",
+    "plateCode": "14",
+    "districts": [
+      "Dörtdivan",
+      "Gerede",
+      "Göynük",
+      "Kıbrıscık",
+      "Mengen",
+      "Bolu Merkez",
+      "Mudurnu",
+      "Seben",
+      "Yeniçağa"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Bolu Otogarı"
+    ],
+    "neighborCorridors": [
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Bolu",
+      "Abant / Kartalkaya (Bolu)"
+    ]
+  },
+  {
+    "city": "Burdur",
+    "plateCode": "15",
+    "districts": [
+      "Ağlasun",
+      "Altınyayla",
+      "Bucak",
+      "Çavdır",
+      "Çeltikçi",
+      "Gölhisar",
+      "Karamanlı",
+      "Kemer",
+      "Burdur Merkez",
+      "Tefenni",
+      "Yeşilova"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Burdur",
+      "Burdur",
+      "Burdur",
+      "Burdur",
+      "Burdur"
+    ]
+  },
+  {
+    "city": "Bursa",
+    "plateCode": "16",
+    "districts": [
+      "Büyükorhan",
+      "Gemlik",
+      "Gürsu",
+      "Harmancık",
+      "İnegöl",
+      "İznik",
+      "Karacabey",
+      "Keles",
+      "Kestel",
+      "Mudanya",
+      "Mustafakemalpaşa",
+      "Nilüfer",
+      "Orhaneli",
+      "Orhangazi",
+      "Osmangazi",
+      "Yenişehir",
+      "Yıldırım",
+      "Uludağ"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Bursa Şehirlerarası Otobüs Terminali"
+    ],
+    "neighborCorridors": [
+      "Bursa",
+      "Bursa",
+      "Bursa",
+      "Bursa",
+      "Bursa",
+      "Bursa",
+      "Bursa",
+      "Uludağ (Bursa)"
+    ]
+  },
+  {
+    "city": "Çanakkale",
+    "plateCode": "17",
+    "districts": [
+      "Ayvacık",
+      "Bayramiç",
+      "Biga",
+      "Bozcaada",
+      "Çan",
+      "Eceabat",
+      "Ezine",
+      "Gelibolu",
+      "Gökçeada",
+      "Lapseki",
+      "Çanakkale Merkez",
+      "Yenice"
+    ],
+    "airports": [
+      "Çanakkale Havalimanı (CKZ)",
+      "Gökçeada Havalimanı (GKD)"
+    ],
+    "busTerminals": [
+      "Çanakkale Otogarı"
+    ],
+    "neighborCorridors": [
+      "Çanakkale",
+      "Çanakkale",
+      "Çanakkale"
+    ]
+  },
+  {
+    "city": "Çankırı",
+    "plateCode": "18",
+    "districts": [
+      "Atkaracalar",
+      "Bayramören",
+      "Çerkeş",
+      "Eldivan",
+      "Ilgaz",
+      "Kızılırmak",
+      "Korgun",
+      "Kurşunlu",
+      "Çankırı Merkez",
+      "Orta",
+      "Şabanözü",
+      "Yapraklı"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Çankırı",
+      "Çankırı",
+      "Çankırı",
+      "Çankırı",
+      "Çankırı",
+      "Çankırı"
+    ]
+  },
+  {
+    "city": "Çorum",
+    "plateCode": "19",
+    "districts": [
+      "Alaca",
+      "Bayat",
+      "Boğazkale",
+      "Dodurga",
+      "İskilip",
+      "Kargı",
+      "Laçin",
+      "Mecitözü",
+      "Çorum Merkez",
+      "Oğuzlar",
+      "Ortaköy",
+      "Osmancık",
+      "Sungurlu",
+      "Uğurludağ"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Çorum",
+      "Çorum",
+      "Çorum",
+      "Çorum",
+      "Çorum",
+      "Çorum",
+      "Çorum"
+    ]
+  },
+  {
+    "city": "Denizli",
+    "plateCode": "20",
+    "districts": [
+      "Acıpayam",
+      "Babadağ",
+      "Baklan",
+      "Bekilli",
+      "Beyağaç",
+      "Bozkurt",
+      "Buldan",
+      "Çal",
+      "Çameli",
+      "Çardak",
+      "Çivril",
+      "Güney",
+      "Honaz",
+      "Kale",
+      "Merkezefendi",
+      "Pamukkale",
+      "Sarayköy",
+      "Serinhisar",
+      "Tavas"
+    ],
+    "airports": [
+      "Denizli Çardak Havalimanı (DNZ)"
+    ],
+    "busTerminals": [
+      "Denizli Otogarı"
+    ],
+    "neighborCorridors": [
+      "Denizli",
+      "Denizli",
+      "Denizli",
+      "Denizli",
+      "Denizli",
+      "Denizli",
+      "Pamukkale (Denizli)",
+      "Pamukkale (Denizli)"
+    ]
+  },
+  {
+    "city": "Diyarbakır",
+    "plateCode": "21",
+    "districts": [
+      "Bağlar",
+      "Bismil",
+      "Çermik",
+      "Çınar",
+      "Çüngüş",
+      "Dicle",
+      "Eğil",
+      "Ergani",
+      "Hani",
+      "Hazro",
+      "Kayapınar",
+      "Kocaköy",
+      "Kulp",
+      "Lice",
+      "Silvan",
+      "Sur",
+      "Yenişehir"
+    ],
+    "airports": [
+      "Diyarbakır Havalimanı (DIY)"
+    ],
+    "busTerminals": [
+      "Diyarbakır Otogarı (DİŞTİ)"
+    ],
+    "neighborCorridors": [
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır",
+      "Diyarbakır"
+    ]
+  },
+  {
+    "city": "Edirne",
+    "plateCode": "22",
+    "districts": [
+      "Enez",
+      "Havsa",
+      "İpsala",
+      "Keşan",
+      "Lalapaşa",
+      "Meriç",
+      "Edirne Merkez",
+      "Süloğlu",
+      "Uzunköprü"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Edirne Otogarı"
+    ],
+    "neighborCorridors": [
+      "Edirne",
+      "Edirne",
+      "Edirne",
+      "Edirne"
+    ]
+  },
+  {
+    "city": "Elazığ",
+    "plateCode": "23",
+    "districts": [
+      "Ağın",
+      "Alacakaya",
+      "Arıcak",
+      "Baskil",
+      "Karakoçan",
+      "Keban",
+      "Kovancılar",
+      "Maden",
+      "Elazığ Merkez",
+      "Palu",
+      "Sivrice"
+    ],
+    "airports": [
+      "Elazığ Havalimanı (EZS)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Elazığ",
+      "Elazığ",
+      "Elazığ",
+      "Elazığ",
+      "Elazığ"
+    ]
+  },
+  {
+    "city": "Erzincan",
+    "plateCode": "24",
+    "districts": [
+      "Çayırlı",
+      "İliç",
+      "Kemah",
+      "Kemaliye",
+      "Erzincan Merkez",
+      "Otlukbeli",
+      "Refahiye",
+      "Tercan",
+      "Üzümlü"
+    ],
+    "airports": [
+      "Erzincan Havalimanı (ERC)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan",
+      "Erzincan"
+    ]
+  },
+  {
+    "city": "Erzurum",
+    "plateCode": "25",
+    "districts": [
+      "Aşkale",
+      "Aziziye",
+      "Çat",
+      "Hınıs",
+      "Horasan",
+      "İspir",
+      "Karaçoban",
+      "Karayazı",
+      "Köprüköy",
+      "Narman",
+      "Oltu",
+      "Olur",
+      "Palandöken",
+      "Pasinler",
+      "Pazaryolu",
+      "Şenkaya",
+      "Tekman",
+      "Tortum",
+      "Uzundere",
+      "Yakutiye"
+    ],
+    "airports": [
+      "Erzurum Havalimanı (ERZ)"
+    ],
+    "busTerminals": [
+      "Erzurum Otogarı"
+    ],
+    "neighborCorridors": [
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum",
+      "Erzurum"
+    ]
+  },
+  {
+    "city": "Eskişehir",
+    "plateCode": "26",
+    "districts": [
+      "Alpu",
+      "Beylikova",
+      "Çifteler",
+      "Günyüzü",
+      "Han",
+      "İnönü",
+      "Mahmudiye",
+      "Mihalgazi",
+      "Mihalıççık",
+      "Odunpazarı",
+      "Sarıcakaya",
+      "Seyitgazi",
+      "Sivrihisar",
+      "Tepebaşı"
+    ],
+    "airports": [
+      "Hasan Polatkan Havalimanı (AOE)"
+    ],
+    "busTerminals": [
+      "Eskişehir Otogarı"
+    ],
+    "neighborCorridors": [
+      "Eskişehir",
+      "Eskişehir",
+      "Eskişehir",
+      "Eskişehir",
+      "Eskişehir",
+      "Eskişehir"
+    ]
+  },
+  {
+    "city": "Gaziantep",
+    "plateCode": "27",
+    "districts": [
+      "Araban",
+      "İslahiye",
+      "Karkamış",
+      "Nizip",
+      "Nurdağı",
+      "Oğuzeli",
+      "Şahinbey",
+      "Şehitkamil",
+      "Yavuzeli"
+    ],
+    "airports": [
+      "Gaziantep Havalimanı (GZT)"
+    ],
+    "busTerminals": [
+      "Gaziantep Otogarı"
+    ],
+    "neighborCorridors": [
+      "Gaziantep",
+      "Gaziantep",
+      "Gaziantep",
+      "Gaziantep",
+      "Gaziantep",
+      "Gaziantep"
+    ]
+  },
+  {
+    "city": "Giresun",
+    "plateCode": "28",
+    "districts": [
+      "Alucra",
+      "Bulancak",
+      "Çamoluk",
+      "Çanakçı",
+      "Dereli",
+      "Doğankent",
+      "Espiye",
+      "Eynesil",
+      "Görele",
+      "Güce",
+      "Keşap",
+      "Giresun Merkez",
+      "Piraziz",
+      "Şebinkarahisar",
+      "Tirebolu",
+      "Yağlıdere"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Giresun Otogarı"
+    ],
+    "neighborCorridors": [
+      "Giresun",
+      "Giresun",
+      "Giresun",
+      "Giresun",
+      "Giresun"
+    ]
+  },
+  {
+    "city": "Gümüşhane",
+    "plateCode": "29",
+    "districts": [
+      "Kelkit",
+      "Köse",
+      "Kürtün",
+      "Gümüşhane Merkez",
+      "Şiran",
+      "Torul"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Gümüşhane",
+      "Gümüşhane",
+      "Gümüşhane",
+      "Gümüşhane"
+    ]
+  },
+  {
+    "city": "Hakkari",
+    "plateCode": "30",
+    "districts": [
+      "Çukurca",
+      "Derecik",
+      "Hakkari Merkez",
+      "Şemdinli",
+      "Yüksekova"
+    ],
+    "airports": [
+      "Hakkâri Yüksekova Selahaddin Eyyubi Havalimanı (YKO)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Hakkari",
+      "Hakkari"
+    ]
+  },
+  {
+    "city": "Hatay",
+    "plateCode": "31",
+    "districts": [
+      "Altınözü",
+      "Antakya",
+      "Arsuz",
+      "Belen",
+      "Defne",
+      "Dörtyol",
+      "Erzin",
+      "Hassa",
+      "İskenderun",
+      "Kırıkhan",
+      "Kumlu",
+      "Payas",
+      "Reyhanlı",
+      "Samandağ",
+      "Yayladağı"
+    ],
+    "airports": [
+      "Hatay Havalimanı (HTY)"
+    ],
+    "busTerminals": [
+      "Hatay (Antakya) Otogarı",
+      "İskenderun Otogarı"
+    ],
+    "neighborCorridors": [
+      "Hatay",
+      "Hatay",
+      "Hatay"
+    ]
+  },
+  {
+    "city": "Isparta",
+    "plateCode": "32",
+    "districts": [
+      "Aksu",
+      "Atabey",
+      "Eğirdir",
+      "Gelendost",
+      "Gönen",
+      "Keçiborlu",
+      "Isparta Merkez",
+      "Senirkent",
+      "Sütçüler",
+      "Şarkikaraağaç",
+      "Uluborlu",
+      "Yalvaç",
+      "Yenişarbademli"
+    ],
+    "airports": [
+      "Isparta Süleyman Demirel Havalimanı (ISE)"
+    ],
+    "busTerminals": [
+      "Isparta Otogarı"
+    ],
+    "neighborCorridors": [
+      "Isparta",
+      "Isparta",
+      "Isparta",
+      "Isparta"
+    ]
+  },
+  {
+    "city": "Mersin",
+    "plateCode": "33",
+    "districts": [
+      "Akdeniz",
+      "Anamur",
+      "Aydıncık",
+      "Bozyazı",
+      "Çamlıyayla",
+      "Erdemli",
+      "Gülnar",
+      "Mezitli",
+      "Mut",
+      "Silifke",
+      "Tarsus",
+      "Toroslar",
+      "Yenişehir"
+    ],
+    "airports": [
+      "Çukurova Uluslararası Havalimanı (COV)"
+    ],
+    "busTerminals": [
+      "Mersin Otogarı (MEŞOT)"
+    ],
+    "neighborCorridors": [
+      "Mersin",
+      "Mersin",
+      "Mersin",
+      "Mersin",
+      "Mersin",
+      "Anamur (Mersin)",
+      "Çukurova Uluslararası Havalimanı (COV)",
+      "Tarsus (Mersin)"
+    ]
+  },
+  {
+    "city": "İstanbul",
+    "plateCode": "34",
+    "districts": [
+      "Adalar",
+      "Arnavutköy",
+      "Ataşehir",
+      "Avcılar",
+      "Bağcılar",
+      "Bahçelievler",
+      "Bakırköy",
+      "Başakşehir",
+      "Bayrampaşa",
+      "Beşiktaş",
+      "Beykoz",
+      "Beylikdüzü",
+      "Beyoğlu",
+      "Büyükçekmece",
+      "Çatalca",
+      "Çekmeköy",
+      "Esenler",
+      "Esenyurt",
+      "Eyüpsultan",
+      "Fatih",
+      "Gaziosmanpaşa",
+      "Güngören",
+      "Kadıköy",
+      "Kağıthane",
+      "Kartal",
+      "Küçükçekmece",
+      "Maltepe",
+      "Pendik",
+      "Sancaktepe",
+      "Sarıyer",
+      "Silivri",
+      "Sultanbeyli",
+      "Sultangazi",
+      "Şile",
+      "Şişli",
+      "Tuzla",
+      "Ümraniye",
+      "Üsküdar",
+      "Zeytinburnu"
+    ],
+    "airports": [
+      "İstanbul Havalimanı (IST)",
+      "Sabiha Gökçen Havalimanı (SAW)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "İstanbul",
+      "İstanbul",
+      "İstanbul",
+      "İstanbul"
+    ]
+  },
+  {
+    "city": "İzmir",
+    "plateCode": "35",
+    "districts": [
+      "Aliağa",
+      "Balçova",
+      "Bayındır",
+      "Bayraklı",
+      "Bergama",
+      "Beydağ",
+      "Bornova",
+      "Buca",
+      "Çeşme",
+      "Çiğli",
+      "Dikili",
+      "Foça",
+      "Gaziemir",
+      "Güzelbahçe",
+      "Karabağlar",
+      "Karaburun",
+      "Karşıyaka",
+      "Kemalpaşa",
+      "Kınık",
+      "Kiraz",
+      "Konak",
+      "Menderes",
+      "Menemen",
+      "Narlıdere",
+      "Ödemiş",
+      "Seferihisar",
+      "Selçuk",
+      "Tire",
+      "Torbalı",
+      "Urla",
+      "Alaçatı",
+      "Gümüldür / Özdere",
+      "Sığacık"
+    ],
+    "airports": [
+      "Adnan Menderes Havalimanı (ADB)"
+    ],
+    "busTerminals": [
+      "İzmir Şehirlerarası Otobüs Terminali (İZOTAŞ)",
+      "Çeşme Otogarı"
+    ],
+    "neighborCorridors": [
+      "İzmir",
+      "İzmir",
+      "İzmir"
+    ]
+  },
+  {
+    "city": "Kars",
+    "plateCode": "36",
+    "districts": [
+      "Akyaka",
+      "Arpaçay",
+      "Digor",
+      "Kağızman",
+      "Kars Merkez",
+      "Sarıkamış",
+      "Selim",
+      "Susuz"
+    ],
+    "airports": [
+      "Kars Havalimanı (KSY)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kars",
+      "Kars",
+      "Kars",
+      "Kars"
+    ]
+  },
+  {
+    "city": "Kastamonu",
+    "plateCode": "37",
+    "districts": [
+      "Abana",
+      "Ağlı",
+      "Araç",
+      "Azdavay",
+      "Bozkurt",
+      "Cide",
+      "Çatalzeytin",
+      "Daday",
+      "Devrekani",
+      "Doğanyurt",
+      "Hanönü",
+      "İhsangazi",
+      "İnebolu",
+      "Küre",
+      "Kastamonu Merkez",
+      "Pınarbaşı",
+      "Seydiler",
+      "Şenpazar",
+      "Taşköprü",
+      "Tosya"
+    ],
+    "airports": [
+      "Kastamonu Uzunyazı Havalimanı (KFS)"
+    ],
+    "busTerminals": [
+      "Kastamonu Otogarı"
+    ],
+    "neighborCorridors": [
+      "Kastamonu",
+      "Kastamonu",
+      "Kastamonu",
+      "Kastamonu",
+      "Kastamonu"
+    ]
+  },
+  {
+    "city": "Kayseri",
+    "plateCode": "38",
+    "districts": [
+      "Akkışla",
+      "Bünyan",
+      "Develi",
+      "Felahiye",
+      "Hacılar",
+      "İncesu",
+      "Kocasinan",
+      "Melikgazi",
+      "Özvatan",
+      "Pınarbaşı",
+      "Sarıoğlan",
+      "Sarız",
+      "Talas",
+      "Tomarza",
+      "Yahyalı",
+      "Yeşilhisar"
+    ],
+    "airports": [
+      "Erkilet Havalimanı (ASR)"
+    ],
+    "busTerminals": [
+      "Kayseri Otogarı"
+    ],
+    "neighborCorridors": [
+      "Kayseri",
+      "Kayseri",
+      "Kayseri",
+      "Kayseri",
+      "Kayseri",
+      "Kayseri"
+    ]
+  },
+  {
+    "city": "Kırklareli",
+    "plateCode": "39",
+    "districts": [
+      "Babaeski",
+      "Demirköy",
+      "Kofçaz",
+      "Lüleburgaz",
+      "Kırklareli Merkez",
+      "Pehlivanköy",
+      "Pınarhisar",
+      "Vize"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kırklareli",
+      "Kırklareli",
+      "Kırklareli"
+    ]
+  },
+  {
+    "city": "Kırşehir",
+    "plateCode": "40",
+    "districts": [
+      "Akçakent",
+      "Akpınar",
+      "Boztepe",
+      "Çiçekdağı",
+      "Kaman",
+      "Kırşehir Merkez",
+      "Mucur"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kırşehir",
+      "Kırşehir",
+      "Kırşehir",
+      "Kırşehir",
+      "Kırşehir"
+    ]
+  },
+  {
+    "city": "Kocaeli",
+    "plateCode": "41",
+    "districts": [
+      "Başiskele",
+      "Çayırova",
+      "Darıca",
+      "Derince",
+      "Dilovası",
+      "Gebze",
+      "Gölcük",
+      "İzmit",
+      "Kandıra",
+      "Karamürsel",
+      "Kartepe",
+      "Körfez"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Kocaeli (İzmit) Otogarı"
+    ],
+    "neighborCorridors": [
+      "Kocaeli",
+      "Kocaeli",
+      "Kocaeli",
+      "Kocaeli",
+      "Kartepe / Maşukiye (Kocaeli)"
+    ]
+  },
+  {
+    "city": "Konya",
+    "plateCode": "42",
+    "districts": [
+      "Ahırlı",
+      "Akören",
+      "Akşehir",
+      "Altınekin",
+      "Beyşehir",
+      "Bozkır",
+      "Cihanbeyli",
+      "Çeltik",
+      "Çumra",
+      "Derbent",
+      "Derebucak",
+      "Doğanhisar",
+      "Emirgazi",
+      "Ereğli",
+      "Güneysınır",
+      "Hadim",
+      "Halkapınar",
+      "Hüyük",
+      "Ilgın",
+      "Kadınhanı",
+      "Karapınar",
+      "Karatay",
+      "Kulu",
+      "Meram",
+      "Sarayönü",
+      "Selçuklu",
+      "Seydişehir",
+      "Taşkent",
+      "Tuzlukçu",
+      "Yalıhüyük",
+      "Yunak"
+    ],
+    "airports": [
+      "Konya Havalimanı (KYA)"
+    ],
+    "busTerminals": [
+      "Konya Otogarı"
+    ],
+    "neighborCorridors": [
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya",
+      "Konya"
+    ]
+  },
+  {
+    "city": "Kütahya",
+    "plateCode": "43",
+    "districts": [
+      "Altıntaş",
+      "Aslanapa",
+      "Çavdarhisar",
+      "Domaniç",
+      "Dumlupınar",
+      "Emet",
+      "Gediz",
+      "Hisarcık",
+      "Kütahya Merkez",
+      "Pazarlar",
+      "Simav",
+      "Şaphane",
+      "Tavşanlı"
+    ],
+    "airports": [
+      "Zafer Havalimanı (KZR)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kütahya",
+      "Kütahya",
+      "Kütahya",
+      "Kütahya",
+      "Kütahya",
+      "Kütahya",
+      "Kütahya"
+    ]
+  },
+  {
+    "city": "Malatya",
+    "plateCode": "44",
+    "districts": [
+      "Akçadağ",
+      "Arapgir",
+      "Arguvan",
+      "Battalgazi",
+      "Darende",
+      "Doğanşehir",
+      "Doğanyol",
+      "Hekimhan",
+      "Kale",
+      "Kuluncak",
+      "Pütürge",
+      "Yazıhan",
+      "Yeşilyurt"
+    ],
+    "airports": [
+      "Malatya Havalimanı (MLX)"
+    ],
+    "busTerminals": [
+      "Malatya Otogarı (MAŞTİ)"
+    ],
+    "neighborCorridors": [
+      "Malatya",
+      "Malatya",
+      "Malatya",
+      "Malatya",
+      "Malatya",
+      "Malatya"
+    ]
+  },
+  {
+    "city": "Manisa",
+    "plateCode": "45",
+    "districts": [
+      "Ahmetli",
+      "Akhisar",
+      "Alaşehir",
+      "Demirci",
+      "Gölmarmara",
+      "Gördes",
+      "Kırkağaç",
+      "Köprübaşı",
+      "Kula",
+      "Salihli",
+      "Sarıgöl",
+      "Saruhanlı",
+      "Selendi",
+      "Soma",
+      "Şehzadeler",
+      "Turgutlu",
+      "Yunusemre"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Manisa Otogarı"
+    ],
+    "neighborCorridors": [
+      "Manisa",
+      "Manisa",
+      "Manisa",
+      "Manisa",
+      "Manisa",
+      "Manisa"
+    ]
+  },
+  {
+    "city": "Kahramanmaraş",
+    "plateCode": "46",
+    "districts": [
+      "Afşin",
+      "Andırın",
+      "Çağlayancerit",
+      "Dulkadiroğlu",
+      "Ekinözü",
+      "Elbistan",
+      "Göksun",
+      "Nurhak",
+      "Onikişubat",
+      "Pazarcık",
+      "Türkoğlu"
+    ],
+    "airports": [
+      "Kahramanmaraş Havalimanı (KCM)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kahramanmaraş",
+      "Kahramanmaraş",
+      "Kahramanmaraş",
+      "Kahramanmaraş",
+      "Kahramanmaraş",
+      "Kahramanmaraş",
+      "Kahramanmaraş"
+    ]
+  },
+  {
+    "city": "Mardin",
+    "plateCode": "47",
+    "districts": [
+      "Artuklu",
+      "Dargeçit",
+      "Derik",
+      "Kızıltepe",
+      "Mazıdağı",
+      "Midyat",
+      "Nusaybin",
+      "Ömerli",
+      "Savur",
+      "Yeşilli"
+    ],
+    "airports": [
+      "Mardin Prof. Dr. Aziz Sancar Havalimanı (MQM)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Mardin",
+      "Mardin",
+      "Mardin",
+      "Mardin"
+    ]
+  },
+  {
+    "city": "Muğla",
+    "plateCode": "48",
+    "districts": [
+      "Bodrum",
+      "Dalaman",
+      "Datça",
+      "Fethiye",
+      "Kavaklıdere",
+      "Köyceğiz",
+      "Marmaris",
+      "Menteşe",
+      "Milas",
+      "Ortaca",
+      "Seydikemer",
+      "Ula",
+      "Yatağan",
+      "Göcek",
+      "Ölüdeniz",
+      "Yalıkavak",
+      "Turgutreis",
+      "Göltürkbükü",
+      "Gümbet / Bitez",
+      "İçmeler",
+      "Dalyan",
+      "Sarıgerme",
+      "Akyaka"
+    ],
+    "airports": [
+      "Dalaman Havalimanı (DLM)",
+      "Imsık Havaalanı (BXN)",
+      "Milas-Bodrum Havalimanı (BJV)"
+    ],
+    "busTerminals": [
+      "Bodrum Otogarı",
+      "Marmaris Otogarı",
+      "Fethiye Otogarı",
+      "Muğla Otogarı"
+    ],
+    "neighborCorridors": [
+      "Muğla",
+      "Muğla",
+      "Muğla",
+      "Muğla",
+      "Bodrum (Muğla)",
+      "Fethiye / Ölüdeniz (Muğla)",
+      "Göcek (Muğla)",
+      "Marmaris (Muğla)"
+    ]
+  },
+  {
+    "city": "Muş",
+    "plateCode": "49",
+    "districts": [
+      "Bulanık",
+      "Hasköy",
+      "Korkut",
+      "Malazgirt",
+      "Muş Merkez",
+      "Varto"
+    ],
+    "airports": [
+      "Muş Havalimanı (MSR)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Muş",
+      "Muş",
+      "Muş",
+      "Muş",
+      "Muş",
+      "Muş"
+    ]
+  },
+  {
+    "city": "Nevşehir",
+    "plateCode": "50",
+    "districts": [
+      "Acıgöl",
+      "Avanos",
+      "Derinkuyu",
+      "Gülşehir",
+      "Hacıbektaş",
+      "Kozaklı",
+      "Nevşehir Merkez",
+      "Ürgüp",
+      "Göreme",
+      "Uçhisar",
+      "Ortahisar"
+    ],
+    "airports": [
+      "Nevşehir Kapadokya Havalimanı (NAV)"
+    ],
+    "busTerminals": [
+      "Nevşehir Otogarı",
+      "Göreme Otogarı"
+    ],
+    "neighborCorridors": [
+      "Nevşehir",
+      "Nevşehir",
+      "Nevşehir",
+      "Nevşehir",
+      "Nevşehir",
+      "Göreme / Kapadokya (Nevşehir)",
+      "Ürgüp (Nevşehir)",
+      "Avanos (Nevşehir)"
+    ]
+  },
+  {
+    "city": "Niğde",
+    "plateCode": "51",
+    "districts": [
+      "Altunhisar",
+      "Bor",
+      "Çamardı",
+      "Çiftlik",
+      "Niğde Merkez",
+      "Ulukışla"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Niğde",
+      "Niğde",
+      "Niğde",
+      "Niğde",
+      "Niğde",
+      "Niğde"
+    ]
+  },
+  {
+    "city": "Ordu",
+    "plateCode": "52",
+    "districts": [
+      "Akkuş",
+      "Altınordu",
+      "Aybastı",
+      "Çamaş",
+      "Çatalpınar",
+      "Çaybaşı",
+      "Fatsa",
+      "Gölköy",
+      "Gülyalı",
+      "Gürgentepe",
+      "İkizce",
+      "Kabadüz",
+      "Kabataş",
+      "Korgan",
+      "Kumru",
+      "Mesudiye",
+      "Perşembe",
+      "Ulubey",
+      "Ünye"
+    ],
+    "airports": [
+      "Ordu Giresun Havalimanı (OGU)"
+    ],
+    "busTerminals": [
+      "Ordu Otogarı"
+    ],
+    "neighborCorridors": [
+      "Ordu",
+      "Ordu",
+      "Ordu",
+      "Ordu"
+    ]
+  },
+  {
+    "city": "Rize",
+    "plateCode": "53",
+    "districts": [
+      "Ardeşen",
+      "Çamlıhemşin",
+      "Çayeli",
+      "Derepazarı",
+      "Fındıklı",
+      "Güneysu",
+      "Hemşin",
+      "İkizdere",
+      "İyidere",
+      "Kalkandere",
+      "Rize Merkez",
+      "Pazar",
+      "Ayder Yaylası"
+    ],
+    "airports": [
+      "Rize-Artvin Havalimanı (RZV)"
+    ],
+    "busTerminals": [
+      "Rize Otogarı"
+    ],
+    "neighborCorridors": [
+      "Rize",
+      "Rize",
+      "Rize",
+      "Rize",
+      "Ayder Yaylası (Rize)"
+    ]
+  },
+  {
+    "city": "Sakarya",
+    "plateCode": "54",
+    "districts": [
+      "Adapazarı",
+      "Akyazı",
+      "Arifiye",
+      "Erenler",
+      "Ferizli",
+      "Geyve",
+      "Hendek",
+      "Karapürçek",
+      "Karasu",
+      "Kaynarca",
+      "Kocaali",
+      "Pamukova",
+      "Sapanca",
+      "Serdivan",
+      "Söğütlü",
+      "Taraklı"
+    ],
+    "airports": [],
+    "busTerminals": [
+      "Sakarya Otogarı"
+    ],
+    "neighborCorridors": [
+      "Sakarya",
+      "Sakarya",
+      "Sakarya",
+      "Sakarya",
+      "Sakarya",
+      "Sakarya",
+      "Sapanca (Sakarya)"
+    ]
+  },
+  {
+    "city": "Samsun",
+    "plateCode": "55",
+    "districts": [
+      "Alaçam",
+      "Asarcık",
+      "Atakum",
+      "Ayvacık",
+      "Bafra",
+      "Canik",
+      "Çarşamba",
+      "Havza",
+      "İlkadım",
+      "Kavak",
+      "Ladik",
+      "Salıpazarı",
+      "Tekkeköy",
+      "Terme",
+      "Vezirköprü",
+      "Yakakent",
+      "19 Mayıs"
+    ],
+    "airports": [
+      "Samsun Çarşamba Havalimanı (SZF)",
+      "Samsun Havalimanı (SSX)"
+    ],
+    "busTerminals": [
+      "Samsun Yusuf Ziya Yılmaz Otogarı"
+    ],
+    "neighborCorridors": [
+      "Samsun",
+      "Samsun",
+      "Samsun",
+      "Samsun",
+      "Samsun"
+    ]
+  },
+  {
+    "city": "Siirt",
+    "plateCode": "56",
+    "districts": [
+      "Baykan",
+      "Eruh",
+      "Kurtalan",
+      "Siirt Merkez",
+      "Pervari",
+      "Şirvan",
+      "Tillo"
+    ],
+    "airports": [
+      "Siirt Havalimanı (SXZ)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Siirt",
+      "Siirt",
+      "Siirt",
+      "Siirt"
+    ]
+  },
+  {
+    "city": "Sinop",
+    "plateCode": "57",
+    "districts": [
+      "Ayancık",
+      "Boyabat",
+      "Dikmen",
+      "Durağan",
+      "Erfelek",
+      "Gerze",
+      "Sinop Merkez",
+      "Saraydüzü",
+      "Türkeli"
+    ],
+    "airports": [
+      "Sinop Havalimanı (NOP)"
+    ],
+    "busTerminals": [
+      "Sinop Otogarı"
+    ],
+    "neighborCorridors": [
+      "Sinop",
+      "Sinop",
+      "Sinop"
+    ]
+  },
+  {
+    "city": "Sivas",
+    "plateCode": "58",
+    "districts": [
+      "Akıncılar",
+      "Altınyayla",
+      "Divriği",
+      "Doğanşar",
+      "Gemerek",
+      "Gölova",
+      "Gürün",
+      "Hafik",
+      "İmranlı",
+      "Kangal",
+      "Koyulhisar",
+      "Sivas Merkez",
+      "Suşehri",
+      "Şarkışla",
+      "Ulaş",
+      "Yıldızeli",
+      "Zara"
+    ],
+    "airports": [
+      "Sivas Nuri Demirağ Havalimanı (VAS)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas",
+      "Sivas"
+    ]
+  },
+  {
+    "city": "Tekirdağ",
+    "plateCode": "59",
+    "districts": [
+      "Çerkezköy",
+      "Çorlu",
+      "Ergene",
+      "Hayrabolu",
+      "Kapaklı",
+      "Malkara",
+      "Marmaraereğlisi",
+      "Muratlı",
+      "Saray",
+      "Süleymanpaşa",
+      "Şarköy"
+    ],
+    "airports": [
+      "Tekirdağ Çorlu Havalimanı (TEQ)"
+    ],
+    "busTerminals": [
+      "Tekirdağ Otogarı"
+    ],
+    "neighborCorridors": [
+      "Tekirdağ",
+      "Tekirdağ",
+      "Tekirdağ",
+      "Tekirdağ"
+    ]
+  },
+  {
+    "city": "Tokat",
+    "plateCode": "60",
+    "districts": [
+      "Almus",
+      "Artova",
+      "Başçiftlik",
+      "Erbaa",
+      "Tokat Merkez",
+      "Niksar",
+      "Pazar",
+      "Reşadiye",
+      "Sulusaray",
+      "Turhal",
+      "Yeşilyurt",
+      "Zile"
+    ],
+    "airports": [
+      "Tokat Havalimanı (TJK)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Tokat",
+      "Tokat",
+      "Tokat",
+      "Tokat",
+      "Tokat"
+    ]
+  },
+  {
+    "city": "Trabzon",
+    "plateCode": "61",
+    "districts": [
+      "Akçaabat",
+      "Araklı",
+      "Arsin",
+      "Beşikdüzü",
+      "Çarşıbaşı",
+      "Çaykara",
+      "Dernekpazarı",
+      "Düzköy",
+      "Hayrat",
+      "Köprübaşı",
+      "Maçka",
+      "Of",
+      "Ortahisar",
+      "Sürmene",
+      "Şalpazarı",
+      "Tonya",
+      "Vakfıkebir",
+      "Yomra",
+      "Uzungöl"
+    ],
+    "airports": [
+      "Trabzon Havalimanı (TZX)"
+    ],
+    "busTerminals": [
+      "Trabzon Şehirlerarası Otobüs Terminali"
+    ],
+    "neighborCorridors": [
+      "Trabzon",
+      "Trabzon",
+      "Trabzon",
+      "Trabzon"
+    ]
+  },
+  {
+    "city": "Tunceli",
+    "plateCode": "62",
+    "districts": [
+      "Çemişgezek",
+      "Hozat",
+      "Mazgirt",
+      "Tunceli Merkez",
+      "Nazımiye",
+      "Ovacık",
+      "Pertek",
+      "Pülümür"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Tunceli",
+      "Tunceli",
+      "Tunceli"
+    ]
+  },
+  {
+    "city": "Şanlıurfa",
+    "plateCode": "63",
+    "districts": [
+      "Akçakale",
+      "Birecik",
+      "Bozova",
+      "Ceylanpınar",
+      "Eyyübiye",
+      "Halfeti",
+      "Haliliye",
+      "Harran",
+      "Hilvan",
+      "Karaköprü",
+      "Siverek",
+      "Suruç",
+      "Viranşehir"
+    ],
+    "airports": [
+      "Şanlıurfa GAP Havalimanı (GNY)",
+      "Şanlıurfa Havalimanı (SFQ)"
+    ],
+    "busTerminals": [
+      "Şanlıurfa Otogarı"
+    ],
+    "neighborCorridors": [
+      "Şanlıurfa",
+      "Şanlıurfa",
+      "Şanlıurfa",
+      "Şanlıurfa"
+    ]
+  },
+  {
+    "city": "Uşak",
+    "plateCode": "64",
+    "districts": [
+      "Banaz",
+      "Eşme",
+      "Karahallı",
+      "Uşak Merkez",
+      "Sivaslı",
+      "Ulubey"
+    ],
+    "airports": [
+      "Uşak Havalimanı (USQ)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Uşak",
+      "Uşak",
+      "Uşak",
+      "Uşak"
+    ]
+  },
+  {
+    "city": "Van",
+    "plateCode": "65",
+    "districts": [
+      "Bahçesaray",
+      "Başkale",
+      "Çaldıran",
+      "Çatak",
+      "Edremit",
+      "Erciş",
+      "Gevaş",
+      "Gürpınar",
+      "İpekyolu",
+      "Muradiye",
+      "Özalp",
+      "Saray",
+      "Tuşba"
+    ],
+    "airports": [
+      "Van Ferit Melen Havalimanı (VAN)"
+    ],
+    "busTerminals": [
+      "Van Otogarı"
+    ],
+    "neighborCorridors": [
+      "Van",
+      "Van",
+      "Van",
+      "Van",
+      "Van"
+    ]
+  },
+  {
+    "city": "Yozgat",
+    "plateCode": "66",
+    "districts": [
+      "Akdağmadeni",
+      "Aydıncık",
+      "Boğazlıyan",
+      "Çandır",
+      "Çayıralan",
+      "Çekerek",
+      "Kadışehri",
+      "Yozgat Merkez",
+      "Saraykent",
+      "Sarıkaya",
+      "Sorgun",
+      "Şefaatli",
+      "Yenifakılı",
+      "Yerköy"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Yozgat",
+      "Yozgat",
+      "Yozgat",
+      "Yozgat",
+      "Yozgat",
+      "Yozgat",
+      "Yozgat",
+      "Yozgat"
+    ]
+  },
+  {
+    "city": "Zonguldak",
+    "plateCode": "67",
+    "districts": [
+      "Alaplı",
+      "Çaycuma",
+      "Devrek",
+      "Ereğli",
+      "Gökçebey",
+      "Kilimli",
+      "Kozlu",
+      "Zonguldak Merkez"
+    ],
+    "airports": [
+      "Zonguldak Havalimanı (ONQ)"
+    ],
+    "busTerminals": [
+      "Zonguldak Otogarı"
+    ],
+    "neighborCorridors": [
+      "Zonguldak",
+      "Zonguldak",
+      "Zonguldak",
+      "Zonguldak"
+    ]
+  },
+  {
+    "city": "Aksaray",
+    "plateCode": "68",
+    "districts": [
+      "Ağaçören",
+      "Eskil",
+      "Gülağaç",
+      "Güzelyurt",
+      "Aksaray Merkez",
+      "Ortaköy",
+      "Sarıyahşi"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Aksaray",
+      "Aksaray",
+      "Aksaray",
+      "Aksaray",
+      "Aksaray"
+    ]
+  },
+  {
+    "city": "Bayburt",
+    "plateCode": "69",
+    "districts": [
+      "Aydıntepe",
+      "Demirözü",
+      "Bayburt Merkez"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Bayburt",
+      "Bayburt",
+      "Bayburt",
+      "Bayburt",
+      "Bayburt"
+    ]
+  },
+  {
+    "city": "Karaman",
+    "plateCode": "70",
+    "districts": [
+      "Ayrancı",
+      "Başyayla",
+      "Ermenek",
+      "Kazımkarabekir",
+      "Karaman Merkez",
+      "Sarıveliler"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Karaman",
+      "Karaman",
+      "Karaman"
+    ]
+  },
+  {
+    "city": "Kırıkkale",
+    "plateCode": "71",
+    "districts": [
+      "Bahşili",
+      "Balışeyh",
+      "Çelebi",
+      "Delice",
+      "Karakeçili",
+      "Keskin",
+      "Kırıkkale Merkez",
+      "Sulakyurt",
+      "Yahşihan"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kırıkkale",
+      "Kırıkkale",
+      "Kırıkkale",
+      "Kırıkkale",
+      "Kırıkkale"
+    ]
+  },
+  {
+    "city": "Batman",
+    "plateCode": "72",
+    "districts": [
+      "Beşiri",
+      "Gercüş",
+      "Hasankeyf",
+      "Kozluk",
+      "Batman Merkez",
+      "Sason"
+    ],
+    "airports": [
+      "Batman Havalimanı (BAL)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Batman",
+      "Batman",
+      "Batman",
+      "Batman",
+      "Batman"
+    ]
+  },
+  {
+    "city": "Şırnak",
+    "plateCode": "73",
+    "districts": [
+      "Beytüşşebap",
+      "Cizre",
+      "Güçlükonak",
+      "İdil",
+      "Şırnak Merkez",
+      "Silopi",
+      "Uludere"
+    ],
+    "airports": [
+      "Şırnak Şerafettin Elçi Havalimanı (NKT)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Şırnak",
+      "Şırnak",
+      "Şırnak",
+      "Şırnak"
+    ]
+  },
+  {
+    "city": "Bartın",
+    "plateCode": "74",
+    "districts": [
+      "Amasra",
+      "Kurucaşile",
+      "Bartın Merkez",
+      "Ulus"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Bartın",
+      "Bartın",
+      "Bartın"
+    ]
+  },
+  {
+    "city": "Ardahan",
+    "plateCode": "75",
+    "districts": [
+      "Çıldır",
+      "Damal",
+      "Göle",
+      "Hanak",
+      "Ardahan Merkez",
+      "Posof"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Ardahan",
+      "Ardahan",
+      "Ardahan"
+    ]
+  },
+  {
+    "city": "Iğdır",
+    "plateCode": "76",
+    "districts": [
+      "Aralık",
+      "Karakoyunlu",
+      "Iğdır Merkez",
+      "Tuzluca"
+    ],
+    "airports": [
+      "Iğdır Havalimanı (IGD)"
+    ],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Iğdır",
+      "Iğdır"
+    ]
+  },
+  {
+    "city": "Yalova",
+    "plateCode": "77",
+    "districts": [
+      "Altınova",
+      "Armutlu",
+      "Çınarcık",
+      "Çiftlikköy",
+      "Yalova Merkez",
+      "Termal"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Yalova",
+      "Yalova",
+      "Yalova"
+    ]
+  },
+  {
+    "city": "Karabük",
+    "plateCode": "78",
+    "districts": [
+      "Eflani",
+      "Eskipazar",
+      "Karabük Merkez",
+      "Ovacık",
+      "Safranbolu",
+      "Yenice"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Karabük",
+      "Karabük",
+      "Karabük",
+      "Karabük",
+      "Karabük"
+    ]
+  },
+  {
+    "city": "Kilis",
+    "plateCode": "79",
+    "districts": [
+      "Elbeyli",
+      "Kilis Merkez",
+      "Musabeyli",
+      "Polateli"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Kilis"
+    ]
+  },
+  {
+    "city": "Osmaniye",
+    "plateCode": "80",
+    "districts": [
+      "Bahçe",
+      "Düziçi",
+      "Hasanbeyli",
+      "Kadirli",
+      "Osmaniye Merkez",
+      "Sumbas",
+      "Toprakkale"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Osmaniye",
+      "Osmaniye",
+      "Osmaniye",
+      "Osmaniye"
+    ]
+  },
+  {
+    "city": "Düzce",
+    "plateCode": "81",
+    "districts": [
+      "Akçakoca",
+      "Cumayeri",
+      "Çilimli",
+      "Gölyaka",
+      "Gümüşova",
+      "Kaynaşlı",
+      "Düzce Merkez",
+      "Yığılca"
+    ],
+    "airports": [],
+    "busTerminals": [],
+    "neighborCorridors": [
+      "Düzce",
+      "Düzce",
+      "Düzce"
+    ]
+  }
+]
